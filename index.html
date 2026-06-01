@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Black Sun V1: impressora 3D FDM criada para velocidade, acabamento e operação profissional.">
+  <title>Black Sun V1 | Impressora 3D FDM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ir para início">
+      <img class="brand-logo" src="logo-black-star.jpeg" alt="Logo Black Star">
+      <span class="brand-text-wrap">
+        <span class="brand-text">Black Sun V1</span>
+        <span class="brand-subtext">by Black Star</span>
+      </span>
+    </a>
+
+    <button class="menu-btn" aria-label="Abrir menu" aria-controls="mainNav" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="mainNav" aria-label="Menu principal">
+      <a href="#destaques">Destaques</a>
+      <a href="#especificacoes">Especificações</a>
+      <a href="#galeria">Aplicações</a>
+      <a href="#cta">Contato</a>
+    </nav>
+
+    <a class="btn btn-small" href="#cta">Reservar demo</a>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Nova geração FDM</p>
+        <h1>Precisão, potência e estilo para seu estúdio de impressão 3D.</h1>
+        <p class="subtitle">
+          A Black Sun V1 foi projetada para quem quer velocidade de produção, acabamento premium
+          e fluxo de trabalho confiável todos os dias.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#cta">Quero a Black Sun V1</a>
+          <a class="btn btn-outline" href="#especificacoes">Ver ficha técnica</a>
+        </div>
+
+        <ul class="hero-list" aria-label="Benefícios principais">
+          <li>Estrutura rígida para estabilidade em altas velocidades</li>
+          <li>Controle térmico inteligente para camadas consistentes</li>
+          <li>Interface simples para produção em lote ou peça única</li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <p class="hero-label">Black Sun V1 | FDM 3D Printer</p>
+        <div class="printer-stage" id="printerStage">
+          <img id="printerImage" src="blacksun.png" alt="Imagem da impressora 3D Black Sun V1">
+        </div>
+        <p class="media-note" id="mediaNote" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="stats reveal" aria-label="Indicadores da impressora">
+      <article class="stat-card">
+        <p class="stat-value">500 mm/s</p>
+        <p class="stat-label">Velocidade máxima</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-value">320 x 320 x 400</p>
+        <p class="stat-label">Volume de impressão (mm)</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-value">0.05 mm</p>
+        <p class="stat-label">Altura mínima de camada</p>
+      </article>
+    </section>
+
+    <section class="section reveal" id="destaques">
+      <div class="section-head">
+        <p class="eyebrow">Feita para alta performance</p>
+        <h2>Destaques da Black Sun V1</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <p class="feature-index">01</p>
+          <h3>CoreXY de alta resposta</h3>
+          <p>
+            Cinemática otimizada para acelerar sem perder precisão, reduzindo tempo de impressão em
+            peças técnicas e decorativas.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <p class="feature-index">02</p>
+          <h3>Auto calibração inteligente</h3>
+          <p>
+            Rotina de nivelamento automática com compensação dinâmica para manter a primeira camada
+            firme e uniforme.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <p class="feature-index">03</p>
+          <h3>Pronta para múltiplos materiais</h3>
+          <p>
+            Suporte para PLA, PETG, ABS e filamentos técnicos, com controle de temperatura estável
+            durante longas produções.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="especificacoes">
+      <div class="section-head">
+        <p class="eyebrow">Ficha técnica</p>
+        <h2>Especificações técnicas</h2>
+      </div>
+
+      <div class="spec-wrap">
+        <article class="spec-item">
+          <span>Volume de impressão</span>
+          <strong>320 x 320 x 400 mm</strong>
+        </article>
+        <article class="spec-item">
+          <span>Bico padrão</span>
+          <strong>0.4 mm</strong>
+        </article>
+        <article class="spec-item">
+          <span>Temperatura do bico</span>
+          <strong>até 320 C</strong>
+        </article>
+        <article class="spec-item">
+          <span>Temperatura da mesa</span>
+          <strong>até 120 C</strong>
+        </article>
+        <article class="spec-item">
+          <span>Conectividade</span>
+          <strong>Wi-Fi, LAN, USB-C</strong>
+        </article>
+        <article class="spec-item">
+          <span>Sensores</span>
+          <strong>Fim de filamento e anti-falha</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="galeria">
+      <div class="section-head">
+        <p class="eyebrow">Aplicações reais</p>
+        <h2>Do protótipo à produção</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <h3>Produtos para venda</h3>
+          <p>
+            Acabamento visual forte para chaveiros, miniaturas e itens personalizados com repetibilidade.
+          </p>
+        </article>
+
+        <article class="gallery-card">
+          <h3>Peças funcionais</h3>
+          <p>
+            Geometrias técnicas com boa resistência mecânica para uso em oficina, setup e automação.
+          </p>
+        </article>
+
+        <article class="gallery-card">
+          <h3>Prototipagem ágil</h3>
+          <p>
+            Iterações rápidas em design de produto para validar encaixe, volume e estética antes da
+            fabricação final.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta reveal" id="cta">
+      <div class="section-head">
+        <p class="eyebrow">Contato comercial</p>
+        <h2>Pronto para colocar sua produção em outro nível?</h2>
+      </div>
+      <p>
+        Deixe seus dados e receba uma proposta da Black Sun V1 com configuração ideal para o seu tipo
+        de projeto.
+      </p>
+
+      <form class="cta-form" id="ctaForm" novalidate>
+        <label>
+          Nome
+          <input type="text" name="nome" placeholder="Digite seu nome" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="voce@exemplo.com" required>
+        </label>
+        <button type="submit" class="btn btn-solid">Quero conhecer a Black Sun V1</button>
+      </form>
+      <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img class="footer-logo" src="logo-black-star.jpeg" alt="Logo Black Star">
+      <p>Black Sun V1. Impressão 3D FDM de alto desempenho.</p>
+    </div>
+    <p>Copyright <span id="year"></span> | Projeto pedagógico em HTML, CSS e JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
